@@ -11,7 +11,6 @@ const app = document.querySelector("#app");
 const autenticacao = document.querySelector("#autenticacao");
 const menu = document.querySelector(".menu");
 const botaoSair = document.querySelector("#sair");
-const rodape = document.querySelector("#rodape");
 
 const dados = {
   veiculos: [],
@@ -262,7 +261,6 @@ async function entrar(conta) {
   app.hidden = false;
   botaoSair.hidden = false;
 
-  rodape.textContent = "AutoPrime · Dados salvos na nuvem na sua conta.";
 
   try {
     await carregarDados();
@@ -292,7 +290,6 @@ function sairDaTela() {
   menu.hidden = true;
   botaoSair.hidden = true;
 
-  rodape.textContent = "AutoPrime · Faça login para acessar seus dados.";
 
   modoAutenticacao = "entrar";
 
